@@ -1,0 +1,47 @@
+{
+  "name": "dsh-toolcall-id-guard",
+  "version": "0.1.0",
+  "description": "Fill in tool-call ids that OpenAI-compatible providers stream without an id, so DSH does not abort the turn with a format v4 toolCallId mismatch.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zyf2492313716-cloud/dsh-toolcall-id-guard.git"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "cordis",
+    "tool-call",
+    "openai-compatible"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "compatibility": {
+      "dsh": ">=0.2.0",
+      "profiles": [
+        "desktop",
+        "web",
+        "headless"
+      ],
+      "dshReleases": {
+        "0.2.2-rc.5": "compatible"
+      }
+    }
+  }
+}
